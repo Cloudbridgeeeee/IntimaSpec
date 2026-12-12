@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'intimaspec',
   name: 'IntimaSpec',
   domain: 'intimaspec.site',
-  email: 'amara@intimaspec.site',
+  email: 'nkiruka@intimaspec.site',
   tagline: 'Review intimate wellness packaging before print.',
   industries: ['Sextech', 'Consumer Wellness', 'Product Content Operations'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Amara Eze',
+      name: 'Nkiruka Nwafor',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Amara has led product content and packaging launches for consumer wellness brands, coordinating artwork, translations and distributor listings across several markets. Amara founded IntimaSpec after seeing how easily an approved claim or care instruction drifts between a specification and the printed box.',
+      bio: 'Nkiruka has led product content and packaging launches for consumer wellness brands, coordinating artwork, translations and distributor listings across several markets. Nkiruka founded IntimaSpec after seeing how easily an approved claim or care instruction drifts between a specification and the printed box.',
       focus: ['Product content operations', 'Brand partnerships', 'Product direction'],
       quote: 'What is printed on the box should match what the product team approved — word for word, in every language.',
     },
@@ -175,7 +175,7 @@ export const business: Business = {
     heading: 'Built by people who have proofread the box at midnight.',
     paragraphs: [
       'IntimaSpec helps intimate wellness brands check packaging, instructions and distributor listings against approved product information before print. AI compares the wording; brand and quality teams decide.',
-      'Amara Eze led packaging launches across several markets and saw approved wording change on its way to the printer. Kemi Adesanya builds the extraction and comparison pipeline on AWS so every flag points back to the approved sentence and the exact proof.',
+      'Nkiruka Nwafor led packaging launches across several markets and saw approved wording change on its way to the printer. Kemi Adesanya builds the extraction and comparison pipeline on AWS so every flag points back to the approved sentence and the exact proof.',
     ],
     principles: [
       { title: 'Accuracy is respect', body: 'Customers deserve packaging that says exactly what was approved.' },

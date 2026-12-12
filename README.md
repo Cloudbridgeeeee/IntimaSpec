@@ -7,10 +7,10 @@ AI packaging review software for intimate wellness brands. IntimaSpec extracts w
 Marketing website and interactive product demonstration for IntimaSpec.
 
 - Industry: Sextech, Consumer Wellness, Product Content Operations
-- Founder: Amara Eze (Founder & CEO)
+- Founder: Nkiruka Nwafor (Founder & CEO)
 - Co-founder: Kemi Adesanya (Co-founder & CTO)
 
-- Contact: amara@intimaspec.site
+- Contact: nkiruka@intimaspec.site
 - Business model: Monthly subscriptions by active SKUs
 
 ## Stack
