@@ -4,8 +4,8 @@
   "description": "AI packaging review software for intimate wellness brands. IntimaSpec extracts wording from artwork, instruction inserts and distributor listings and compares it with approved product information, so brand and quality teams can catch changed claims, missing care instructions and translation inconsistencies before print.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fbf5f3",
-  "theme_color": "#fbf5f3",
+  "background_color": "#faf5f2",
+  "theme_color": "#faf5f2",
   "icons": [
     {
       "src": "/favicon.svg",
