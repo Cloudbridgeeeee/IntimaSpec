@@ -1,4 +1,4 @@
-# IntimaSpec — proposed AWS architecture
+# IntimaSpec: proposed AWS architecture
 
 IntimaSpec is designed on AWS to read packaging artwork and inserts accurately, compare wording against a brand's approved copy, and keep every brand's unreleased artwork private and traceable.
 
@@ -47,16 +47,16 @@ Orchestrates each upload: triggers extraction and comparison, assigns flags to t
 
 ## Principles
 
-- **Approved copy is the reference** — Comparisons only ever point back to wording your team has approved.
-- **Unreleased artwork stays private** — Each brand's files are isolated and encrypted, and never used to train shared models.
-- **Traceable to the file** — Every flag links to the panel, revision and file it came from.
+- **Approved copy is the reference**. Comparisons only ever point back to wording your team has approved.
+- **Unreleased artwork stays private**. Each brand's files are isolated and encrypted, and never used to train shared models.
+- **Traceable to the file**. Every flag links to the panel, revision and file it came from.
 
 ## Safeguards
 
-- **Reviewers decide** — IntimaSpec flags differences. Brand and quality teams decide whether each one needs an edit.
-- **No invented claims** — The assistant never writes health or medical claims or states regulatory approvals that are not in your approved copy.
-- **Side-by-side evidence** — Every flag shows the approved sentence and the draft sentence together, so reviewers can judge quickly.
-- **Discreet and secure** — Encrypted storage, role-based access and a full log of who viewed and approved each revision.
+- **Reviewers decide**. IntimaSpec flags differences. Brand and quality teams decide whether each one needs an edit.
+- **No invented claims**. The assistant never writes health or medical claims or states regulatory approvals that are not in your approved copy.
+- **Side-by-side evidence**. Every flag shows the approved sentence and the draft sentence together, so reviewers can judge quickly.
+- **Discreet and secure**. Encrypted storage, role-based access and a full log of who viewed and approved each revision.
 
 ## MVP scope
 
